@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="PHAT Phak — IT Professional and Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.58" stop-color="#0b1f35"/>
+      <stop offset="1" stop-color="#123a5c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#f5c451"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="1055" cy="38" r="150" fill="#22d3ee" opacity="0.08"/>
+  <circle cx="1120" cy="275" r="190" fill="#f5c451" opacity="0.07"/>
+  <path d="M760 238 L850 178 L915 205 L1010 112 L1105 142" fill="none" stroke="#22d3ee" stroke-width="3" opacity="0.55"/>
+  <g fill="#f5c451">
+    <circle cx="760" cy="238" r="5"/><circle cx="850" cy="178" r="5"/>
+    <circle cx="915" cy="205" r="5"/><circle cx="1010" cy="112" r="5"/>
+    <circle cx="1105" cy="142" r="5"/>
+  </g>
+  <rect x="72" y="62" width="64" height="6" rx="3" fill="url(#accent)"/>
+  <text x="72" y="128" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff">PHAT Phak</text>
+  <text x="74" y="168" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#a5f3fc">IT Professional · Full-Stack &amp; Mobile Developer</text>
+  <text x="74" y="207" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" fill="#cbd5e1">Cybersecurity · Cloud · Digital Transformation · Algorithmic Trading</text>
+  <text x="74" y="248" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="2" fill="#f5c451">BUILD · SECURE · AUTOMATE</text>
+</svg>
