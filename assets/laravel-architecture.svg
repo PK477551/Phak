@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Laravel backend architecture">
+  <rect width="1200" height="260" rx="24" fill="#0b1f35"/>
+  <text x="600" y="48" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Laravel Backend Architecture</text>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle">
+    <rect x="55" y="105" width="170" height="72" rx="16" fill="#123a5c" stroke="#38bdf8"/>
+    <text x="140" y="137" fill="#ffffff">Web / Mobile</text><text x="140" y="163" fill="#a5f3fc">Clients</text>
+    <rect x="300" y="105" width="190" height="72" rx="16" fill="#3b1116" stroke="#ff2d20"/>
+    <text x="395" y="137" fill="#ffffff">Laravel API</text><text x="395" y="163" fill="#fecaca">PHP Backend</text>
+    <rect x="565" y="105" width="190" height="72" rx="16" fill="#123a5c" stroke="#f5c451"/>
+    <text x="660" y="137" fill="#ffffff">Auth &amp; Roles</text><text x="660" y="163" fill="#fde68a">Secure Access</text>
+    <rect x="830" y="82" width="300" height="52" rx="14" fill="#123a5c" stroke="#22d3ee"/>
+    <text x="980" y="115" fill="#ffffff">Database · Storage · Cache</text>
+    <rect x="830" y="150" width="300" height="52" rx="14" fill="#123a5c" stroke="#a78bfa"/>
+    <text x="980" y="183" fill="#ffffff">Queues · Webhooks · Automation</text>
+  </g>
+  <g stroke="#e2e8f0" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M225 141 H292"/><path d="M490 141 H557"/><path d="M755 128 L822 112"/><path d="M755 154 L822 174"/>
+  </g>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#e2e8f0"/></marker></defs>
+</svg>

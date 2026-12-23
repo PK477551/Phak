@@ -73,11 +73,41 @@ I am a **backend developer using the Laravel Framework**, with an IT background 
 - **Automation pipelines** connecting TradingView, Telegram, and MetaTrader 5
 - **Bilingual products** that make technology easier for Khmer and English users
 
+## 🏗️ Laravel Backend Architecture
+
+<p align="center">
+  <img src="./assets/laravel-architecture.svg" alt="Laravel backend architecture" width="100%" />
+</p>
+
+## 🧩 Backend Services
+
+- **Laravel web applications** — business systems, dashboards, and admin panels
+- **REST API development** — secure APIs for web, mobile, and third-party integrations
+- **Authentication systems** — login, roles, permissions, and protected resources
+- **Database-backed workflows** — records, files, approvals, sharing, and reporting
+- **Automation &amp; webhooks** — Telegram, MetaTrader 5, and external service integrations
+- **Cloud-ready deployment** — Firebase, Google Cloud, and maintainable production systems
+
+## 🌱 Currently Focused On
+
+- Building stronger **Laravel backend architecture**
+- Improving **API security and access control**
+- Developing **automation pipelines** for trading alerts and business workflows
+- Creating bilingual **Khmer / English** products for Cambodian users
+
 ## 📊 GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=PK477551&show_icons=true&theme=tokyonight&hide_border=true" alt="PHAT Phak GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PK477551&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PK477551&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PK477551&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
 </p>
 
 ---
