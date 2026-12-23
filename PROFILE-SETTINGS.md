@@ -8,7 +8,7 @@ Use these exact settings to complete the public GitHub profile.
 - **Bio:** Backend Developer using Laravel Framework | PHP · REST APIs · Secure & Scalable Systems
 - **Location:** Cambodia
 - **Website:** https://khmer-kitchen-share.vercel.app
-- **Status:** 💻 Building Laravel backend systems
+- **Status:** Building Laravel backend systems
 - **Pronouns:** Leave blank unless PHAT chooses otherwise
 - **Company:** Leave blank unless PHAT chooses to publish it
 
