@@ -65,6 +65,34 @@ I am a **backend developer using the Laravel Framework**, with an IT background 
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
+
+## <img src="https://api.iconify.design/bi/bootstrap.svg?color=%237952b3&width=28&height=28" alt="Bootstrap" width="28" height="28" /> Bootstrap Icons Design
+
+<p align="center">
+  Designed with <strong>Bootstrap Icons</strong> for a clean, professional backend profile.
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="150"><img src="https://api.iconify.design/bi/code-slash.svg?color=%23ff2d20&width=34&height=34" alt="code-slash" width="34" height="34" /><br /><strong>Laravel</strong><br />Backend Framework</td>
+    <td align="center" width="150"><img src="https://api.iconify.design/bi/filetype-php.svg?color=%23777bb4&width=34&height=34" alt="filetype-php" width="34" height="34" /><br /><strong>PHP</strong><br />Server Language</td>
+    <td align="center" width="150"><img src="https://api.iconify.design/bi/diagram-3.svg?color=%230b7285&width=34&height=34" alt="diagram-3" width="34" height="34" /><br /><strong>REST API</strong><br />API Architecture</td>
+    <td align="center" width="150"><img src="https://api.iconify.design/bi/database.svg?color=%23f59f00&width=34&height=34" alt="database" width="34" height="34" /><br /><strong>Database</strong><br />Data Workflows</td>
+  </tr>
+  <tr>
+    <td align="center" width="150"><img src="https://api.iconify.design/bi/shield-lock.svg?color=%232f9e44&width=34&height=34" alt="shield-lock" width="34" height="34" /><br /><strong>Security</strong><br />Auth &amp; Permissions</td>
+    <td align="center" width="150"><img src="https://api.iconify.design/bi/cloud-arrow-up.svg?color=%231971c2&width=34&height=34" alt="cloud-arrow-up" width="34" height="34" /><br /><strong>Cloud</strong><br />Deployment</td>
+    <td align="center" width="150"><img src="https://api.iconify.design/bi/gear-wide-connected.svg?color=%237952b3&width=34&height=34" alt="gear-wide-connected" width="34" height="34" /><br /><strong>Automation</strong><br />Queues &amp; Webhooks</td>
+    <td align="center" width="150"><img src="https://api.iconify.design/bi/graph-up-arrow.svg?color=%23e8590c&width=34&height=34" alt="graph-up-arrow" width="34" height="34" /><br /><strong>Trading Tools</strong><br />Pine Script &amp; MT5</td>
+  </tr>
+  <tr>
+    <td align="center" width="150"><img src="https://api.iconify.design/bi/phone.svg?color=%2302569b&width=34&height=34" alt="phone" width="34" height="34" /><br /><strong>Mobile API</strong><br />Flutter Clients</td>
+    <td align="center" width="150"><img src="https://api.iconify.design/bi/git.svg?color=%23f05032&width=34&height=34" alt="git" width="34" height="34" /><br /><strong>Git</strong><br />Version Control</td>
+    <td align="center" width="150"><img src="https://api.iconify.design/bi/github.svg?color=%236e5494&width=34&height=34" alt="github" width="34" height="34" /><br /><strong>GitHub</strong><br />Open Source</td>
+    <td align="center" width="150"><img src="https://api.iconify.design/bi/bootstrap.svg?color=%237952b3&width=34&height=34" alt="bootstrap" width="34" height="34" /><br /><strong>Bootstrap</strong><br />Icons &amp; UI</td>
+  </tr>
+</table>
+
 ## 🎯 What I Build
 
 - **Laravel backend systems** for real business workflows
@@ -79,7 +107,7 @@ I am a **backend developer using the Laravel Framework**, with an IT background 
   <img src="./assets/laravel-architecture.svg" alt="Laravel backend architecture" width="100%" />
 </p>
 
-## 🧩 Backend Services
+## <img src="https://api.iconify.design/bi/gear-wide-connected.svg?color=%237952b3&width=26&height=26" alt="Backend services" width="26" height="26" /> Backend Services
 
 - **Laravel web applications** — business systems, dashboards, and admin panels
 - **REST API development** — secure APIs for web, mobile, and third-party integrations
