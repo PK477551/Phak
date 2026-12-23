@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="PHAT Phak — IT Professional and Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="PHAT Phak — Backend Developer using Laravel Framework">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#07111f"/>
@@ -22,7 +22,7 @@
   </g>
   <rect x="72" y="62" width="64" height="6" rx="3" fill="url(#accent)"/>
   <text x="72" y="128" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff">PHAT Phak</text>
-  <text x="74" y="168" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#a5f3fc">IT Professional · Full-Stack &amp; Mobile Developer</text>
-  <text x="74" y="207" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" fill="#cbd5e1">Cybersecurity · Cloud · Digital Transformation · Algorithmic Trading</text>
-  <text x="74" y="248" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="2" fill="#f5c451">BUILD · SECURE · AUTOMATE</text>
+  <text x="74" y="168" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#a5f3fc">Backend Developer · Laravel Framework · PHP</text>
+  <text x="74" y="207" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" fill="#cbd5e1">REST APIs · Secure Systems · Cloud · Automation</text>
+  <text x="74" y="248" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="2" fill="#f5c451">BACKEND · LARAVEL · SECURE · SCALABLE</text>
 </svg>
